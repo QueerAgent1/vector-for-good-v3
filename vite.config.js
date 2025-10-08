@@ -29,7 +29,5 @@ export default defineConfig({
       }
     }
   },
-  base: process.env.NODE_ENV === 'production' && process.env.GITHUB_PAGES 
-    ? '/vector-for-good/' 
-    : '/'
+  base: '/vector-for-good-v3/'
 })
